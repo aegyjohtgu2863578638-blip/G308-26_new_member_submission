@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>math_quiz</name>
+  <version>0.0.0</version>
+  <description>
+    ROS2 进阶题：摄像头识别显示屏上的数学表达式（白底 Times New Roman 字体），
+    使用 OpenCV 定位屏幕 + Tesseract OCR 识别 + 解析计算，结果发布到 /calculation_result 话题。
+  </description>
+  <maintainer email="zzl@todo.todo">zzl</maintainer>
+  <license>Apache-2.0</license>
+
+  <!-- 构建工具依赖 -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- 运行时依赖 -->
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>rosidl_default_generators</depend>
+
+  <!-- 声明为消息接口包，以便其他包可以依赖本包的消息 -->
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <!-- 运行时的消息运行时依赖 -->
+  <exec_depend>rosidl_default_runtime</exec_depend>
+
+  <!-- 测试依赖 -->
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

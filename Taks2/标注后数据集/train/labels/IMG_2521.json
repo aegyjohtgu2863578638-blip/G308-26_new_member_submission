@@ -1,0 +1,127 @@
+{
+  "version": "3.3.9",
+  "flags": {},
+  "shapes": [
+    {
+      "kie_linking": [],
+      "label": "basket",
+      "score": null,
+      "points": [
+        [
+          918.2500000000002,
+          1041.0
+        ],
+        [
+          1862.0000000000002,
+          1041.0
+        ],
+        [
+          1862.0000000000002,
+          2322.25
+        ],
+        [
+          918.2500000000002,
+          2322.25
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {}
+    },
+    {
+      "label": "blue",
+      "score": null,
+      "points": [
+        [
+          1743.2500000000002,
+          784.75
+        ],
+        [
+          2243.25,
+          784.75
+        ],
+        [
+          2243.25,
+          1253.5
+        ],
+        [
+          1743.2500000000002,
+          1253.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "blue",
+      "score": null,
+      "points": [
+        [
+          930.7500000000002,
+          272.25
+        ],
+        [
+          1393.2500000000002,
+          272.25
+        ],
+        [
+          1393.2500000000002,
+          784.75
+        ],
+        [
+          930.7500000000002,
+          784.75
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "red",
+      "score": null,
+      "points": [
+        [
+          1299.5000000000002,
+          609.75
+        ],
+        [
+          1774.5000000000002,
+          609.75
+        ],
+        [
+          1774.5000000000002,
+          1122.25
+        ],
+        [
+          1299.5000000000002,
+          1122.25
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_2521.JPG",
+  "imageData": null,
+  "imageHeight": 4032,
+  "imageWidth": 3024,
+  "description": ""
+}

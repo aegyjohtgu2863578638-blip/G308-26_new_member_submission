@@ -1,0 +1,39 @@
+{
+  "version": "3.3.9",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "blue",
+      "score": null,
+      "points": [
+        [
+          812.0000000000002,
+          1047.25
+        ],
+        [
+          2162.0,
+          1047.25
+        ],
+        [
+          2162.0,
+          2466.0
+        ],
+        [
+          812.0000000000002,
+          2466.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "..\\images\\IMG_2560.JPG",
+  "imageData": null,
+  "imageHeight": 4032,
+  "imageWidth": 3024
+}

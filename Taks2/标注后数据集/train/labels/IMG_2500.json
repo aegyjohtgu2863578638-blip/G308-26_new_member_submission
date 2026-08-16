@@ -1,0 +1,39 @@
+{
+  "version": "3.3.9",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "blue",
+      "score": null,
+      "points": [
+        [
+          968.2500000000002,
+          2322.25
+        ],
+        [
+          2305.75,
+          2322.25
+        ],
+        [
+          2305.75,
+          3503.5
+        ],
+        [
+          968.2500000000002,
+          3503.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "..\\images\\IMG_2500.JPG",
+  "imageData": null,
+  "imageHeight": 4032,
+  "imageWidth": 3024
+}

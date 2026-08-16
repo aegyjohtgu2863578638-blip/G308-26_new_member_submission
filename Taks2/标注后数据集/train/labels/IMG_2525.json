@@ -1,0 +1,39 @@
+{
+  "version": "3.3.9",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "basket",
+      "score": null,
+      "points": [
+        [
+          849.5000000000002,
+          528.5
+        ],
+        [
+          2105.75,
+          528.5
+        ],
+        [
+          2105.75,
+          3297.25
+        ],
+        [
+          849.5000000000002,
+          3297.25
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "..\\images\\IMG_2525.JPG",
+  "imageData": null,
+  "imageHeight": 4032,
+  "imageWidth": 3024
+}

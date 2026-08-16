@@ -1,0 +1,7 @@
+file: output/vins_result_loop.csv
+rows: 723, duration: 87.1 s
+|P| start: 1.71 m   final: 1.39 m
+circle center: (0.32, -1.52, -0.38)   (truth ~(-2.5, 0, 0) local)
+circle radius (full run): 2.64 m   (truth 2.5)
+z last 5s: -0.21 +/- 0.30 m   (truth bobbing +/-0.5, local start=0)
+heading rate: 0.571 rad/s   (truth ~0.4-0.6)

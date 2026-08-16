@@ -1,0 +1,5 @@
+Starting >>> camera_model
+Starting >>> benchmark_publisher
+Starting >>> vins_data_player
+Starting >>> vins_estimator
+Finished <<< vins_data_player [0.54s]

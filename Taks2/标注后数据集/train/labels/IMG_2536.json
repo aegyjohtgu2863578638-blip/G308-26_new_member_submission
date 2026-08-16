@@ -1,0 +1,39 @@
+{
+  "version": "3.3.9",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "basket",
+      "score": null,
+      "points": [
+        [
+          1093.2500000000002,
+          1578.5
+        ],
+        [
+          2118.25,
+          1578.5
+        ],
+        [
+          2118.25,
+          2947.25
+        ],
+        [
+          1093.2500000000002,
+          2947.25
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "..\\images\\IMG_2536.JPG",
+  "imageData": null,
+  "imageHeight": 4032,
+  "imageWidth": 3024
+}

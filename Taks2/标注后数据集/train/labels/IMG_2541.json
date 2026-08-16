@@ -1,0 +1,126 @@
+{
+  "version": "3.3.9",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "basket",
+      "score": null,
+      "points": [
+        [
+          980.7500000000002,
+          1028.5
+        ],
+        [
+          1805.7500000000002,
+          1028.5
+        ],
+        [
+          1805.7500000000002,
+          2441.0
+        ],
+        [
+          980.7500000000002,
+          2441.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "blue",
+      "score": null,
+      "points": [
+        [
+          2224.5,
+          1528.5
+        ],
+        [
+          2699.5,
+          1528.5
+        ],
+        [
+          2699.5,
+          2009.75
+        ],
+        [
+          2224.5,
+          2009.75
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "blue",
+      "score": null,
+      "points": [
+        [
+          1068.2500000000002,
+          1791.0
+        ],
+        [
+          1612.0000000000002,
+          1791.0
+        ],
+        [
+          1612.0000000000002,
+          2291.0
+        ],
+        [
+          1068.2500000000002,
+          2291.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "red",
+      "score": null,
+      "points": [
+        [
+          1155.7500000000002,
+          1253.5
+        ],
+        [
+          1768.2500000000002,
+          1253.5
+        ],
+        [
+          1768.2500000000002,
+          1859.75
+        ],
+        [
+          1155.7500000000002,
+          1859.75
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "..\\..\\valid\\images\\IMG_2541.JPG",
+  "imageData": null,
+  "imageHeight": 4032,
+  "imageWidth": 3024
+}

@@ -1,0 +1,126 @@
+{
+  "version": "3.3.9",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "blue",
+      "score": null,
+      "points": [
+        [
+          1749.5000000000002,
+          1122.25
+        ],
+        [
+          2068.25,
+          1122.25
+        ],
+        [
+          2068.25,
+          1459.75
+        ],
+        [
+          1749.5000000000002,
+          1459.75
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "basket",
+      "score": null,
+      "points": [
+        [
+          462.0000000000002,
+          1734.75
+        ],
+        [
+          1712.0000000000002,
+          1734.75
+        ],
+        [
+          1712.0000000000002,
+          3534.75
+        ],
+        [
+          462.0000000000002,
+          3534.75
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "red",
+      "score": null,
+      "points": [
+        [
+          824.5000000000002,
+          2047.25
+        ],
+        [
+          1649.5000000000002,
+          2047.25
+        ],
+        [
+          1649.5000000000002,
+          2797.25
+        ],
+        [
+          824.5000000000002,
+          2797.25
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "blue",
+      "score": null,
+      "points": [
+        [
+          780.7500000000002,
+          2716.0
+        ],
+        [
+          1599.5000000000002,
+          2716.0
+        ],
+        [
+          1599.5000000000002,
+          3347.25
+        ],
+        [
+          780.7500000000002,
+          3347.25
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "..\\images\\IMG_2547.JPG",
+  "imageData": null,
+  "imageHeight": 4032,
+  "imageWidth": 3024
+}

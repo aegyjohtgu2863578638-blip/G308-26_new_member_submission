@@ -1,0 +1,97 @@
+{
+  "version": "3.3.9",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "basket",
+      "score": null,
+      "points": [
+        [
+          468.2500000000002,
+          1634.75
+        ],
+        [
+          1699.5000000000002,
+          1634.75
+        ],
+        [
+          1699.5000000000002,
+          3653.5
+        ],
+        [
+          468.2500000000002,
+          3653.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "blue",
+      "score": null,
+      "points": [
+        [
+          693.2500000000002,
+          1828.5
+        ],
+        [
+          1549.5000000000002,
+          1828.5
+        ],
+        [
+          1549.5000000000002,
+          2622.25
+        ],
+        [
+          693.2500000000002,
+          2622.25
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "blue",
+      "score": null,
+      "points": [
+        [
+          755.7500000000002,
+          2616.0
+        ],
+        [
+          1587.0000000000002,
+          2616.0
+        ],
+        [
+          1587.0000000000002,
+          3366.0
+        ],
+        [
+          755.7500000000002,
+          3366.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "..\\images\\IMG_2629.JPG",
+  "imageData": null,
+  "imageHeight": 4032,
+  "imageWidth": 3024
+}

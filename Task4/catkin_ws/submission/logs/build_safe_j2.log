@@ -1,0 +1,538 @@
+Starting >>> benchmark_publisher
+[ 50%] Building CXX object CMakeFiles/benchmark_publisher.dir/src/benchmark_publisher_node.cpp.o
+[100%] Linking CXX executable benchmark_publisher
+[100%] Built target benchmark_publisher
+-- Install configuration: "Release"
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/lib/benchmark_publisher/benchmark_publisher
+-- Set runtime path of "/home/zzl/catkin_ws/install/benchmark_publisher/lib/benchmark_publisher/benchmark_publisher" to ""
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/MH_05_difficult
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/MH_05_difficult/data.csv
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/V1_01_easy
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/V1_01_easy/data.csv
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/MH_03_medium
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/MH_03_medium/data.csv
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/V2_03_difficult
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/V2_03_difficult/data.csv
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/V2_01_easy
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/V2_01_easy/data.csv
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/V1_02_medium
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/V1_02_medium/data.csv
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/V2_02_medium
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/V2_02_medium/data.csv
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/MH_02_easy
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/MH_02_easy/data.csv
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/MH_04_difficult
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/MH_04_difficult/data.csv
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/V1_03_difficult
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/V1_03_difficult/data.csv
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/MH_01_easy
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/config/MH_01_easy/data.csv
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/ament_index/resource_index/package_run_dependencies/benchmark_publisher
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/ament_index/resource_index/parent_prefix_path/benchmark_publisher
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/environment/ament_prefix_path.sh
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/environment/ament_prefix_path.dsv
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/environment/path.sh
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/environment/path.dsv
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/local_setup.bash
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/local_setup.sh
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/local_setup.zsh
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/local_setup.dsv
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/package.dsv
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/ament_index/resource_index/packages/benchmark_publisher
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/cmake/benchmark_publisherConfig.cmake
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/cmake/benchmark_publisherConfig-version.cmake
+-- Installing: /home/zzl/catkin_ws/install/benchmark_publisher/share/benchmark_publisher/package.xml
+Finished <<< benchmark_publisher [7.61s]
+Starting >>> camera_model
+Consolidate compiler generated dependencies of target camera_model
+Consolidate compiler generated dependencies of target Calibration
+[  3%] Building CXX object CMakeFiles/camera_model.dir/src/chessboard/Chessboard.cc.o
+[  7%] Building CXX object CMakeFiles/Calibration.dir/src/intrinsic_calib.cc.o
+[ 11%] Building CXX object CMakeFiles/camera_model.dir/src/calib/CameraCalibration.cc.o
+[ 14%] Building CXX object CMakeFiles/Calibration.dir/src/chessboard/Chessboard.cc.o
+[ 18%] Building CXX object CMakeFiles/camera_model.dir/src/camera_models/Camera.cc.o
+[ 22%] Building CXX object CMakeFiles/Calibration.dir/src/calib/CameraCalibration.cc.o
+[ 25%] Building CXX object CMakeFiles/camera_model.dir/src/camera_models/CameraFactory.cc.o
+[ 29%] Building CXX object CMakeFiles/camera_model.dir/src/camera_models/CostFunctionFactory.cc.o
+[ 33%] Building CXX object CMakeFiles/Calibration.dir/src/camera_models/Camera.cc.o
+[ 37%] Building CXX object CMakeFiles/Calibration.dir/src/camera_models/CameraFactory.cc.o
+[ 40%] Building CXX object CMakeFiles/Calibration.dir/src/camera_models/CostFunctionFactory.cc.o
+[ 44%] Building CXX object CMakeFiles/camera_model.dir/src/camera_models/PinholeCamera.cc.o
+[ 48%] Building CXX object CMakeFiles/camera_model.dir/src/camera_models/CataCamera.cc.o
+[ 51%] Building CXX object CMakeFiles/Calibration.dir/src/camera_models/PinholeCamera.cc.o
+[ 55%] Building CXX object CMakeFiles/camera_model.dir/src/camera_models/EquidistantCamera.cc.o
+[ 59%] Building CXX object CMakeFiles/Calibration.dir/src/camera_models/CataCamera.cc.o
+[ 62%] Building CXX object CMakeFiles/Calibration.dir/src/camera_models/EquidistantCamera.cc.o
+[ 66%] Building CXX object CMakeFiles/camera_model.dir/src/camera_models/ScaramuzzaCamera.cc.o
+[ 70%] Building CXX object CMakeFiles/Calibration.dir/src/camera_models/ScaramuzzaCamera.cc.o
+[ 74%] Building CXX object CMakeFiles/camera_model.dir/src/sparse_graph/Transform.cc.o
+[ 77%] Building CXX object CMakeFiles/camera_model.dir/src/gpl/gpl.cc.o
+[ 81%] Building CXX object CMakeFiles/camera_model.dir/src/gpl/EigenQuaternionParameterization.cc.o
+[ 85%] Linking CXX shared library libcamera_model.so
+[ 85%] Built target camera_model
+[ 88%] Building CXX object CMakeFiles/Calibration.dir/src/sparse_graph/Transform.cc.o
+[ 92%] Building CXX object CMakeFiles/Calibration.dir/src/gpl/gpl.cc.o
+[ 96%] Building CXX object CMakeFiles/Calibration.dir/src/gpl/EigenQuaternionParameterization.cc.o
+[100%] Linking CXX executable Calibration
+[100%] Built target Calibration
+-- Install configuration: "Release"
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/camera_models
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/camera_models/CataCamera.h
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/camera_models/CostFunctionFactory.h
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/camera_models/EquidistantCamera.h
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/camera_models/CameraFactory.h
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/camera_models/PinholeCamera.h
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/camera_models/Camera.h
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/camera_models/ScaramuzzaCamera.h
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/gpl
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/gpl/EigenQuaternionParameterization.h
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/gpl/gpl.h
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/gpl/EigenUtils.h
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/calib
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/calib/CameraCalibration.h
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/sparse_graph
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/sparse_graph/Transform.h
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/chessboard
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/chessboard/Spline.h
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/chessboard/Chessboard.h
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/chessboard/ChessboardCorner.h
+-- Installing: /home/zzl/catkin_ws/install/camera_model/include/camodocal/chessboard/ChessboardQuad.h
+-- Installing: /home/zzl/catkin_ws/install/camera_model/lib/libcamera_model.so
+-- Installing: /home/zzl/catkin_ws/install/camera_model/lib/camera_model/Calibration
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/environment/library_path.sh
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/environment/library_path.dsv
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/ament_index/resource_index/package_run_dependencies/camera_model
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/ament_index/resource_index/parent_prefix_path/camera_model
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/environment/ament_prefix_path.sh
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/environment/ament_prefix_path.dsv
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/environment/path.sh
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/environment/path.dsv
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/local_setup.bash
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/local_setup.sh
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/local_setup.zsh
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/local_setup.dsv
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/package.dsv
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/ament_index/resource_index/packages/camera_model
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/cmake/export_camera_modelExport.cmake
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/cmake/export_camera_modelExport-release.cmake
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/cmake/camera_modelConfig.cmake
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/cmake/camera_modelConfig-version.cmake
+-- Installing: /home/zzl/catkin_ws/install/camera_model/share/camera_model/package.xml
+Finished <<< camera_model [1min 5s]
+Starting >>> vins_data_player
+running egg_info
+writing ../../../build/vins_data_player/vins_data_player.egg-info/PKG-INFO
+writing dependency_links to ../../../build/vins_data_player/vins_data_player.egg-info/dependency_links.txt
+writing entry points to ../../../build/vins_data_player/vins_data_player.egg-info/entry_points.txt
+writing requirements to ../../../build/vins_data_player/vins_data_player.egg-info/requires.txt
+writing top-level names to ../../../build/vins_data_player/vins_data_player.egg-info/top_level.txt
+reading manifest file '../../../build/vins_data_player/vins_data_player.egg-info/SOURCES.txt'
+writing manifest file '../../../build/vins_data_player/vins_data_player.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/zzl/catkin_ws/install/vins_data_player/lib/python3.10/site-packages/vins_data_player-1.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../../build/vins_data_player/vins_data_player.egg-info to /home/zzl/catkin_ws/install/vins_data_player/lib/python3.10/site-packages/vins_data_player-1.0.0-py3.10.egg-info
+running install_scripts
+Installing vins_data_player script to /home/zzl/catkin_ws/install/vins_data_player/lib/vins_data_player
+writing list of installed files to '/home/zzl/catkin_ws/build/vins_data_player/install.log'
+Finished <<< vins_data_player [0.55s]
+Starting >>> vins_estimator
+Consolidate compiler generated dependencies of target vins_estimator
+[ 12%] Building CXX object CMakeFiles/vins_estimator.dir/src/parameters.cpp.o
+[ 12%] Building CXX object CMakeFiles/vins_estimator.dir/src/estimator_node.cpp.o
+[ 18%] Building CXX object CMakeFiles/vins_estimator.dir/src/estimator.cpp.o
+[ 25%] Building CXX object CMakeFiles/vins_estimator.dir/src/feature_manager.cpp.o
+[ 31%] Building CXX object CMakeFiles/vins_estimator.dir/src/factor/pose_local_parameterization.cpp.o
+[ 37%] Building CXX object CMakeFiles/vins_estimator.dir/src/factor/projection_factor.cpp.o
+In file included from /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:2:
+In constructor ‘FeaturePerId::FeaturePerId(FeaturePerId&&)’,
+    inlined from ‘void __gnu_cxx::new_allocator<_Tp>::construct(_Up*, _Args&& ...) [with _Up = FeaturePerId; _Args = {FeaturePerId}; _Tp = std::_List_node<FeaturePerId>]’ at /usr/include/c++/11/ext/new_allocator.h:162:4,
+    inlined from ‘static void std::allocator_traits<std::allocator<_Tp1> >::construct(std::allocator_traits<std::allocator<_Tp1> >::allocator_type&, _Up*, _Args&& ...) [with _Up = FeaturePerId; _Args = {FeaturePerId}; _Tp = std::_List_node<FeaturePerId>]’ at /usr/include/c++/11/bits/alloc_traits.h:516:17,
+    inlined from ‘std::__cxx11::list<_Tp, _Alloc>::_Node* std::__cxx11::list<_Tp, _Alloc>::_M_create_node(_Args&& ...) [with _Args = {FeaturePerId}; _Tp = FeaturePerId; _Alloc = std::allocator<FeaturePerId>]’ at /usr/include/c++/11/bits/stl_list.h:638:33,
+    inlined from ‘void std::__cxx11::list<_Tp, _Alloc>::_M_insert(std::__cxx11::list<_Tp, _Alloc>::iterator, _Args&& ...) [with _Args = {FeaturePerId}; _Tp = FeaturePerId; _Alloc = std::allocator<FeaturePerId>]’ at /usr/include/c++/11/bits/stl_list.h:1912:32,
+    inlined from ‘void std::__cxx11::list<_Tp, _Alloc>::push_back(std::__cxx11::list<_Tp, _Alloc>::value_type&&) [with _Tp = FeaturePerId; _Alloc = std::allocator<FeaturePerId>]’ at /usr/include/c++/11/bits/stl_list.h:1218:24,
+    inlined from ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’ at /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:65:30:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.h:44:7: warning: ‘*(__vector(2) unsigned char*)(&<unnamed> + offsetof(FeaturePerId, FeaturePerId::is_outlier))’ may be used uninitialized [-Wmaybe-uninitialized]
+   44 | class FeaturePerId
+      |       ^~~~~~~~~~~~
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp: In member function ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:65:67: note: ‘<anonymous>’ declared here
+   65 |             feature.push_back(FeaturePerId(feature_id, frame_count));
+      |                                                                   ^
+In file included from /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:2:
+In copy constructor ‘FeaturePerFrame::FeaturePerFrame(const FeaturePerFrame&)’,
+    inlined from ‘void __gnu_cxx::new_allocator<_Tp>::construct(_Up*, _Args&& ...) [with _Up = FeaturePerFrame; _Args = {const FeaturePerFrame&}; _Tp = FeaturePerFrame]’ at /usr/include/c++/11/ext/new_allocator.h:162:4,
+    inlined from ‘static void std::allocator_traits<std::allocator<_Tp1> >::construct(std::allocator_traits<std::allocator<_Tp1> >::allocator_type&, _Up*, _Args&& ...) [with _Up = FeaturePerFrame; _Args = {const FeaturePerFrame&}; _Tp = FeaturePerFrame]’ at /usr/include/c++/11/bits/alloc_traits.h:516:17,
+    inlined from ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = FeaturePerFrame; _Alloc = std::allocator<FeaturePerFrame>]’ at /usr/include/c++/11/bits/stl_vector.h:1192:30,
+    inlined from ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’ at /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:70:44:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.h:18:7: warning: ‘f_per_fra.FeaturePerFrame::z’ may be used uninitialized [-Wmaybe-uninitialized]
+   18 | class FeaturePerFrame
+      |       ^~~~~~~~~~~~~~~
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp: In member function ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:55:25: note: ‘f_per_fra’ declared here
+   55 |         FeaturePerFrame f_per_fra(id_pts.second[0].second, td);
+      |                         ^~~~~~~~~
+In file included from /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:2:
+In copy constructor ‘FeaturePerFrame::FeaturePerFrame(const FeaturePerFrame&)’,
+    inlined from ‘void __gnu_cxx::new_allocator<_Tp>::construct(_Up*, _Args&& ...) [with _Up = FeaturePerFrame; _Args = {const FeaturePerFrame&}; _Tp = FeaturePerFrame]’ at /usr/include/c++/11/ext/new_allocator.h:162:4,
+    inlined from ‘static void std::allocator_traits<std::allocator<_Tp1> >::construct(std::allocator_traits<std::allocator<_Tp1> >::allocator_type&, _Up*, _Args&& ...) [with _Up = FeaturePerFrame; _Args = {const FeaturePerFrame&}; _Tp = FeaturePerFrame]’ at /usr/include/c++/11/bits/alloc_traits.h:516:17,
+    inlined from ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = FeaturePerFrame; _Alloc = std::allocator<FeaturePerFrame>]’ at /usr/include/c++/11/bits/stl_vector.h:1192:30,
+    inlined from ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’ at /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:70:44:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.h:18:7: warning: ‘f_per_fra.FeaturePerFrame::is_used’ may be used uninitialized [-Wmaybe-uninitialized]
+   18 | class FeaturePerFrame
+      |       ^~~~~~~~~~~~~~~
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp: In member function ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:55:25: note: ‘f_per_fra’ declared here
+   55 |         FeaturePerFrame f_per_fra(id_pts.second[0].second, td);
+      |                         ^~~~~~~~~
+In file included from /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:2:
+In copy constructor ‘FeaturePerFrame::FeaturePerFrame(const FeaturePerFrame&)’,
+    inlined from ‘void __gnu_cxx::new_allocator<_Tp>::construct(_Up*, _Args&& ...) [with _Up = FeaturePerFrame; _Args = {const FeaturePerFrame&}; _Tp = FeaturePerFrame]’ at /usr/include/c++/11/ext/new_allocator.h:162:4,
+    inlined from ‘static void std::allocator_traits<std::allocator<_Tp1> >::construct(std::allocator_traits<std::allocator<_Tp1> >::allocator_type&, _Up*, _Args&& ...) [with _Up = FeaturePerFrame; _Args = {const FeaturePerFrame&}; _Tp = FeaturePerFrame]’ at /usr/include/c++/11/bits/alloc_traits.h:516:17,
+    inlined from ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = FeaturePerFrame; _Alloc = std::allocator<FeaturePerFrame>]’ at /usr/include/c++/11/bits/stl_vector.h:1192:30,
+    inlined from ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’ at /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:70:44:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.h:18:7: warning: ‘f_per_fra.FeaturePerFrame::parallax’ may be used uninitialized [-Wmaybe-uninitialized]
+   18 | class FeaturePerFrame
+      |       ^~~~~~~~~~~~~~~
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp: In member function ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:55:25: note: ‘f_per_fra’ declared here
+   55 |         FeaturePerFrame f_per_fra(id_pts.second[0].second, td);
+      |                         ^~~~~~~~~
+In file included from /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:2:
+In copy constructor ‘FeaturePerFrame::FeaturePerFrame(const FeaturePerFrame&)’,
+    inlined from ‘void __gnu_cxx::new_allocator<_Tp>::construct(_Up*, _Args&& ...) [with _Up = FeaturePerFrame; _Args = {const FeaturePerFrame&}; _Tp = FeaturePerFrame]’ at /usr/include/c++/11/ext/new_allocator.h:162:4,
+    inlined from ‘static void std::allocator_traits<std::allocator<_Tp1> >::construct(std::allocator_traits<std::allocator<_Tp1> >::allocator_type&, _Up*, _Args&& ...) [with _Up = FeaturePerFrame; _Args = {const FeaturePerFrame&}; _Tp = FeaturePerFrame]’ at /usr/include/c++/11/bits/alloc_traits.h:516:17,
+    inlined from ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = FeaturePerFrame; _Alloc = std::allocator<FeaturePerFrame>]’ at /usr/include/c++/11/bits/stl_vector.h:1192:30,
+    inlined from ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’ at /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:70:44:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.h:18:7: warning: ‘f_per_fra.FeaturePerFrame::dep_gradient’ may be used uninitialized [-Wmaybe-uninitialized]
+   18 | class FeaturePerFrame
+      |       ^~~~~~~~~~~~~~~
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp: In member function ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:55:25: note: ‘f_per_fra’ declared here
+   55 |         FeaturePerFrame f_per_fra(id_pts.second[0].second, td);
+      |                         ^~~~~~~~~
+[ 43%] Building CXX object CMakeFiles/vins_estimator.dir/src/factor/projection_td_factor.cpp.o
+[ 50%] Building CXX object CMakeFiles/vins_estimator.dir/src/factor/marginalization_factor.cpp.o
+[ 56%] Building CXX object CMakeFiles/vins_estimator.dir/src/utility/utility.cpp.o
+[ 62%] Building CXX object CMakeFiles/vins_estimator.dir/src/utility/visualization.cpp.o
+[ 68%] Building CXX object CMakeFiles/vins_estimator.dir/src/utility/CameraPoseVisualization.cpp.o
+[ 75%] Building CXX object CMakeFiles/vins_estimator.dir/src/initial/solve_5pts.cpp.o
+[ 81%] Building CXX object CMakeFiles/vins_estimator.dir/src/initial/initial_aligment.cpp.o
+[ 87%] Building CXX object CMakeFiles/vins_estimator.dir/src/initial/initial_sfm.cpp.o
+[ 93%] Building CXX object CMakeFiles/vins_estimator.dir/src/initial/initial_ex_rotation.cpp.o
+[100%] Linking CXX executable vins_estimator
+[100%] Built target vins_estimator
+-- Install configuration: "Release"
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/lib/vins_estimator/vins_estimator
+-- Set runtime path of "/home/zzl/catkin_ws/install/vins_estimator/lib/vins_estimator/vins_estimator" to ""
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/vins_estimator/config
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/vins_estimator/config/synthetic
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/vins_estimator/config/synthetic/synthetic_loop_config.yaml
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/vins_estimator/config/synthetic/synthetic_config.yaml
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/vins_estimator/launch
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/vins_estimator/launch/vins_synthetic.launch.py
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/ament_index/resource_index/package_run_dependencies/vins_estimator
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/ament_index/resource_index/parent_prefix_path/vins_estimator
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/vins_estimator/environment/ament_prefix_path.sh
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/vins_estimator/environment/ament_prefix_path.dsv
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/vins_estimator/environment/path.sh
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/vins_estimator/environment/path.dsv
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/vins_estimator/local_setup.bash
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/vins_estimator/local_setup.sh
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/vins_estimator/local_setup.zsh
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/vins_estimator/local_setup.dsv
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/vins_estimator/package.dsv
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/ament_index/resource_index/packages/vins_estimator
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/vins_estimator/cmake/vins_estimatorConfig.cmake
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/vins_estimator/cmake/vins_estimatorConfig-version.cmake
+-- Installing: /home/zzl/catkin_ws/install/vins_estimator/share/vins_estimator/package.xml
+--- stderr: vins_estimator
+In file included from /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:2:
+In constructor ‘FeaturePerId::FeaturePerId(FeaturePerId&&)’,
+    inlined from ‘void __gnu_cxx::new_allocator<_Tp>::construct(_Up*, _Args&& ...) [with _Up = FeaturePerId; _Args = {FeaturePerId}; _Tp = std::_List_node<FeaturePerId>]’ at /usr/include/c++/11/ext/new_allocator.h:162:4,
+    inlined from ‘static void std::allocator_traits<std::allocator<_Tp1> >::construct(std::allocator_traits<std::allocator<_Tp1> >::allocator_type&, _Up*, _Args&& ...) [with _Up = FeaturePerId; _Args = {FeaturePerId}; _Tp = std::_List_node<FeaturePerId>]’ at /usr/include/c++/11/bits/alloc_traits.h:516:17,
+    inlined from ‘std::__cxx11::list<_Tp, _Alloc>::_Node* std::__cxx11::list<_Tp, _Alloc>::_M_create_node(_Args&& ...) [with _Args = {FeaturePerId}; _Tp = FeaturePerId; _Alloc = std::allocator<FeaturePerId>]’ at /usr/include/c++/11/bits/stl_list.h:638:33,
+    inlined from ‘void std::__cxx11::list<_Tp, _Alloc>::_M_insert(std::__cxx11::list<_Tp, _Alloc>::iterator, _Args&& ...) [with _Args = {FeaturePerId}; _Tp = FeaturePerId; _Alloc = std::allocator<FeaturePerId>]’ at /usr/include/c++/11/bits/stl_list.h:1912:32,
+    inlined from ‘void std::__cxx11::list<_Tp, _Alloc>::push_back(std::__cxx11::list<_Tp, _Alloc>::value_type&&) [with _Tp = FeaturePerId; _Alloc = std::allocator<FeaturePerId>]’ at /usr/include/c++/11/bits/stl_list.h:1218:24,
+    inlined from ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’ at /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:65:30:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.h:44:7: warning: ‘*(__vector(2) unsigned char*)(&<unnamed> + offsetof(FeaturePerId, FeaturePerId::is_outlier))’ may be used uninitialized [-Wmaybe-uninitialized]
+   44 | class FeaturePerId
+      |       ^~~~~~~~~~~~
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp: In member function ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:65:67: note: ‘<anonymous>’ declared here
+   65 |             feature.push_back(FeaturePerId(feature_id, frame_count));
+      |                                                                   ^
+In file included from /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:2:
+In copy constructor ‘FeaturePerFrame::FeaturePerFrame(const FeaturePerFrame&)’,
+    inlined from ‘void __gnu_cxx::new_allocator<_Tp>::construct(_Up*, _Args&& ...) [with _Up = FeaturePerFrame; _Args = {const FeaturePerFrame&}; _Tp = FeaturePerFrame]’ at /usr/include/c++/11/ext/new_allocator.h:162:4,
+    inlined from ‘static void std::allocator_traits<std::allocator<_Tp1> >::construct(std::allocator_traits<std::allocator<_Tp1> >::allocator_type&, _Up*, _Args&& ...) [with _Up = FeaturePerFrame; _Args = {const FeaturePerFrame&}; _Tp = FeaturePerFrame]’ at /usr/include/c++/11/bits/alloc_traits.h:516:17,
+    inlined from ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = FeaturePerFrame; _Alloc = std::allocator<FeaturePerFrame>]’ at /usr/include/c++/11/bits/stl_vector.h:1192:30,
+    inlined from ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’ at /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:70:44:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.h:18:7: warning: ‘f_per_fra.FeaturePerFrame::z’ may be used uninitialized [-Wmaybe-uninitialized]
+   18 | class FeaturePerFrame
+      |       ^~~~~~~~~~~~~~~
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp: In member function ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:55:25: note: ‘f_per_fra’ declared here
+   55 |         FeaturePerFrame f_per_fra(id_pts.second[0].second, td);
+      |                         ^~~~~~~~~
+In file included from /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:2:
+In copy constructor ‘FeaturePerFrame::FeaturePerFrame(const FeaturePerFrame&)’,
+    inlined from ‘void __gnu_cxx::new_allocator<_Tp>::construct(_Up*, _Args&& ...) [with _Up = FeaturePerFrame; _Args = {const FeaturePerFrame&}; _Tp = FeaturePerFrame]’ at /usr/include/c++/11/ext/new_allocator.h:162:4,
+    inlined from ‘static void std::allocator_traits<std::allocator<_Tp1> >::construct(std::allocator_traits<std::allocator<_Tp1> >::allocator_type&, _Up*, _Args&& ...) [with _Up = FeaturePerFrame; _Args = {const FeaturePerFrame&}; _Tp = FeaturePerFrame]’ at /usr/include/c++/11/bits/alloc_traits.h:516:17,
+    inlined from ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = FeaturePerFrame; _Alloc = std::allocator<FeaturePerFrame>]’ at /usr/include/c++/11/bits/stl_vector.h:1192:30,
+    inlined from ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’ at /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:70:44:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.h:18:7: warning: ‘f_per_fra.FeaturePerFrame::is_used’ may be used uninitialized [-Wmaybe-uninitialized]
+   18 | class FeaturePerFrame
+      |       ^~~~~~~~~~~~~~~
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp: In member function ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:55:25: note: ‘f_per_fra’ declared here
+   55 |         FeaturePerFrame f_per_fra(id_pts.second[0].second, td);
+      |                         ^~~~~~~~~
+In file included from /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:2:
+In copy constructor ‘FeaturePerFrame::FeaturePerFrame(const FeaturePerFrame&)’,
+    inlined from ‘void __gnu_cxx::new_allocator<_Tp>::construct(_Up*, _Args&& ...) [with _Up = FeaturePerFrame; _Args = {const FeaturePerFrame&}; _Tp = FeaturePerFrame]’ at /usr/include/c++/11/ext/new_allocator.h:162:4,
+    inlined from ‘static void std::allocator_traits<std::allocator<_Tp1> >::construct(std::allocator_traits<std::allocator<_Tp1> >::allocator_type&, _Up*, _Args&& ...) [with _Up = FeaturePerFrame; _Args = {const FeaturePerFrame&}; _Tp = FeaturePerFrame]’ at /usr/include/c++/11/bits/alloc_traits.h:516:17,
+    inlined from ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = FeaturePerFrame; _Alloc = std::allocator<FeaturePerFrame>]’ at /usr/include/c++/11/bits/stl_vector.h:1192:30,
+    inlined from ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’ at /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:70:44:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.h:18:7: warning: ‘f_per_fra.FeaturePerFrame::parallax’ may be used uninitialized [-Wmaybe-uninitialized]
+   18 | class FeaturePerFrame
+      |       ^~~~~~~~~~~~~~~
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp: In member function ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:55:25: note: ‘f_per_fra’ declared here
+   55 |         FeaturePerFrame f_per_fra(id_pts.second[0].second, td);
+      |                         ^~~~~~~~~
+In file included from /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:2:
+In copy constructor ‘FeaturePerFrame::FeaturePerFrame(const FeaturePerFrame&)’,
+    inlined from ‘void __gnu_cxx::new_allocator<_Tp>::construct(_Up*, _Args&& ...) [with _Up = FeaturePerFrame; _Args = {const FeaturePerFrame&}; _Tp = FeaturePerFrame]’ at /usr/include/c++/11/ext/new_allocator.h:162:4,
+    inlined from ‘static void std::allocator_traits<std::allocator<_Tp1> >::construct(std::allocator_traits<std::allocator<_Tp1> >::allocator_type&, _Up*, _Args&& ...) [with _Up = FeaturePerFrame; _Args = {const FeaturePerFrame&}; _Tp = FeaturePerFrame]’ at /usr/include/c++/11/bits/alloc_traits.h:516:17,
+    inlined from ‘void std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = FeaturePerFrame; _Alloc = std::allocator<FeaturePerFrame>]’ at /usr/include/c++/11/bits/stl_vector.h:1192:30,
+    inlined from ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’ at /home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:70:44:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.h:18:7: warning: ‘f_per_fra.FeaturePerFrame::dep_gradient’ may be used uninitialized [-Wmaybe-uninitialized]
+   18 | class FeaturePerFrame
+      |       ^~~~~~~~~~~~~~~
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp: In member function ‘bool FeatureManager::addFeatureCheckParallax(int, const std::map<int, std::vector<std::pair<int, Eigen::Matrix<double, 7, 1> > > >&, double)’:
+/home/zzl/catkin_ws/src/vins_mono/vins_estimator/src/feature_manager.cpp:55:25: note: ‘f_per_fra’ declared here
+   55 |         FeaturePerFrame f_per_fra(id_pts.second[0].second, td);
+      |                         ^~~~~~~~~
+---
+Finished <<< vins_estimator [1min 7s]
+Starting >>> feature_tracker
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+-- Found OpenCV: /usr (found version "4.5.4") 
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem program_options system 
+-- Found camera_model: 1.0.0 (/home/zzl/catkin_ws/install/camera_model/share/camera_model/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/zzl/catkin_ws/build/feature_tracker
+[ 50%] Building CXX object CMakeFiles/feature_tracker.dir/src/feature_tracker_node.cpp.o
+[ 50%] Building CXX object CMakeFiles/feature_tracker.dir/src/parameters.cpp.o
+[ 75%] Building CXX object CMakeFiles/feature_tracker.dir/src/feature_tracker.cpp.o
+[100%] Linking CXX executable feature_tracker
+[100%] Built target feature_tracker
+-- Install configuration: "Release"
+-- Installing: /home/zzl/catkin_ws/install/feature_tracker/lib/feature_tracker/feature_tracker
+-- Set runtime path of "/home/zzl/catkin_ws/install/feature_tracker/lib/feature_tracker/feature_tracker" to ""
+-- Installing: /home/zzl/catkin_ws/install/feature_tracker/share/ament_index/resource_index/package_run_dependencies/feature_tracker
+-- Installing: /home/zzl/catkin_ws/install/feature_tracker/share/ament_index/resource_index/parent_prefix_path/feature_tracker
+-- Installing: /home/zzl/catkin_ws/install/feature_tracker/share/feature_tracker/environment/ament_prefix_path.sh
+-- Installing: /home/zzl/catkin_ws/install/feature_tracker/share/feature_tracker/environment/ament_prefix_path.dsv
+-- Installing: /home/zzl/catkin_ws/install/feature_tracker/share/feature_tracker/environment/path.sh
+-- Installing: /home/zzl/catkin_ws/install/feature_tracker/share/feature_tracker/environment/path.dsv
+-- Installing: /home/zzl/catkin_ws/install/feature_tracker/share/feature_tracker/local_setup.bash
+-- Installing: /home/zzl/catkin_ws/install/feature_tracker/share/feature_tracker/local_setup.sh
+-- Installing: /home/zzl/catkin_ws/install/feature_tracker/share/feature_tracker/local_setup.zsh
+-- Installing: /home/zzl/catkin_ws/install/feature_tracker/share/feature_tracker/local_setup.dsv
+-- Installing: /home/zzl/catkin_ws/install/feature_tracker/share/feature_tracker/package.dsv
+-- Installing: /home/zzl/catkin_ws/install/feature_tracker/share/ament_index/resource_index/packages/feature_tracker
+-- Installing: /home/zzl/catkin_ws/install/feature_tracker/share/feature_tracker/cmake/feature_trackerConfig.cmake
+-- Installing: /home/zzl/catkin_ws/install/feature_tracker/share/feature_tracker/cmake/feature_trackerConfig-version.cmake
+-- Installing: /home/zzl/catkin_ws/install/feature_tracker/share/feature_tracker/package.xml
+Finished <<< feature_tracker [10.7s]
+Starting >>> pose_graph
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)
+-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+-- Found camera_model: 1.0.0 (/home/zzl/catkin_ws/install/camera_model/share/camera_model/cmake)
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem program_options system 
+-- Found OpenCV: /usr (found version "4.5.4") 
+-- Found required Ceres dependency: Eigen version 3.4.0 in /usr/include/eigen3
+-- Found required Ceres dependency: glog
+-- Found required Ceres dependency: gflags
+-- Found Ceres version: 2.0.0 installed in: /usr with components: [EigenSparse, SparseLinearAlgebraLibrary, LAPACK, SuiteSparse, CXSparse, SchurSpecializations, Multithreading]
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/zzl/catkin_ws/build/pose_graph
+[ 14%] Building CXX object CMakeFiles/pose_graph.dir/src/pose_graph_node.cpp.o
+[ 14%] Building CXX object CMakeFiles/pose_graph.dir/src/pose_graph.cpp.o
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/pose_graph.cpp: In member function ‘int PoseGraph::detectLoop(KeyFrame*, int)’:
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/pose_graph.cpp:378:47: warning: comparison of integer expressions of different signedness: ‘DBoW2::EntryId’ {aka ‘unsigned int’} and ‘int’ [-Wsign-compare]
+  378 |             if (min_index == -1 || (ret[i].Id < min_index && ret[i].Score > 0.015))
+In file included from /home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/DBoW/DBoW2.h:63,
+                 from /home/zzl/catkin_ws/src/vins_mono/pose_graph/src/keyframe.h:13,
+                 from /home/zzl/catkin_ws/src/vins_mono/pose_graph/src/pose_graph.h:17,
+                 from /home/zzl/catkin_ws/src/vins_mono/pose_graph/src/pose_graph.cpp:1:
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/DBoW/TemplatedVocabulary.h: In instantiation of ‘void DBoW2::TemplatedVocabulary<TDescriptor, F>::loadBin(const string&) [with TDescriptor = boost::dynamic_bitset<>; F = DBoW2::FBrief; std::string = std::__cxx11::basic_string<char>]’:
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/DBoW/TemplatedVocabulary.h:439:5:   required from ‘DBoW2::TemplatedVocabulary<TDescriptor, F>::TemplatedVocabulary(const string&) [with TDescriptor = boost::dynamic_bitset<>; F = DBoW2::FBrief; std::string = std::__cxx11::basic_string<char>]’
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/pose_graph.cpp:38:39:   required from here
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/DBoW/TemplatedVocabulary.h:1529:29: warning: comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int32_t’ {aka ‘int’} [-Wsign-compare]
+ 1529 |   for(unsigned int i = 0; i < voc.nNodes; ++i)
+      |                           ~~^~~~~~~~~~~~
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/DBoW/TemplatedVocabulary.h:1553:29: warning: comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int32_t’ {aka ‘int’} [-Wsign-compare]
+ 1553 |   for(unsigned int i = 0; i < voc.nWords; ++i)
+      |                           ~~^~~~~~~~~~~~
+[ 21%] Building CXX object CMakeFiles/pose_graph.dir/src/keyframe.cpp.o
+[ 28%] Building CXX object CMakeFiles/pose_graph.dir/src/utility/CameraPoseVisualization.cpp.o
+[ 35%] Building CXX object CMakeFiles/pose_graph.dir/src/ThirdParty/DBoW/BowVector.cpp.o
+[ 42%] Building CXX object CMakeFiles/pose_graph.dir/src/ThirdParty/DBoW/FBrief.cpp.o
+[ 50%] Building CXX object CMakeFiles/pose_graph.dir/src/ThirdParty/DBoW/FeatureVector.cpp.o
+[ 57%] Building CXX object CMakeFiles/pose_graph.dir/src/ThirdParty/DBoW/QueryResults.cpp.o
+[ 64%] Building CXX object CMakeFiles/pose_graph.dir/src/ThirdParty/DBoW/ScoringObject.cpp.o
+[ 71%] Building CXX object CMakeFiles/pose_graph.dir/src/ThirdParty/DUtils/Random.cpp.o
+[ 78%] Building CXX object CMakeFiles/pose_graph.dir/src/ThirdParty/DUtils/Timestamp.cpp.o
+[ 85%] Building CXX object CMakeFiles/pose_graph.dir/src/ThirdParty/DVision/BRIEF.cpp.o
+[ 92%] Building CXX object CMakeFiles/pose_graph.dir/src/ThirdParty/VocabularyBinary.cpp.o
+In file included from /home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/VocabularyBinary.cpp:1:
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/VocabularyBinary.hpp: In constructor ‘VINSLoop::Vocabulary::Vocabulary()’:
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/VocabularyBinary.hpp:31:11: warning: ‘VINSLoop::Vocabulary::nodes’ will be initialized after [-Wreorder]
+   31 |     Node* nodes;
+      |           ^~~~~
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/VocabularyBinary.hpp:29:13: warning:   ‘int32_t VINSLoop::Vocabulary::nWords’ [-Wreorder]
+   29 |     int32_t nWords;
+      |             ^~~~~~
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/VocabularyBinary.cpp:5:1: warning:   when initialized here [-Wreorder]
+    5 | VINSLoop::Vocabulary::Vocabulary()
+      | ^~~~~~~~
+[100%] Linking CXX executable pose_graph
+[100%] Built target pose_graph
+-- Install configuration: "Release"
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/lib/pose_graph/pose_graph
+-- Set runtime path of "/home/zzl/catkin_ws/install/pose_graph/lib/pose_graph/pose_graph" to ""
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/support_files
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/support_files/paper
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/support_files/paper/tro_technical_report.pdf
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/support_files/image
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/support_files/image/vins_black.png
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/support_files/image/vins.png
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/support_files/paper_bib.txt
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/support_files/brief_k10L6.bin
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/support_files/brief_pattern.yml
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/ament_index/resource_index/package_run_dependencies/pose_graph
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/ament_index/resource_index/parent_prefix_path/pose_graph
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/environment/ament_prefix_path.sh
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/environment/ament_prefix_path.dsv
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/environment/path.sh
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/environment/path.dsv
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/local_setup.bash
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/local_setup.sh
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/local_setup.zsh
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/local_setup.dsv
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/package.dsv
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/ament_index/resource_index/packages/pose_graph
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/cmake/pose_graphConfig.cmake
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/cmake/pose_graphConfig-version.cmake
+-- Installing: /home/zzl/catkin_ws/install/pose_graph/share/pose_graph/package.xml
+--- stderr: pose_graph
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/pose_graph.cpp: In member function ‘int PoseGraph::detectLoop(KeyFrame*, int)’:
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/pose_graph.cpp:378:47: warning: comparison of integer expressions of different signedness: ‘DBoW2::EntryId’ {aka ‘unsigned int’} and ‘int’ [-Wsign-compare]
+  378 |             if (min_index == -1 || (ret[i].Id < min_index && ret[i].Score > 0.015))
+In file included from /home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/DBoW/DBoW2.h:63,
+                 from /home/zzl/catkin_ws/src/vins_mono/pose_graph/src/keyframe.h:13,
+                 from /home/zzl/catkin_ws/src/vins_mono/pose_graph/src/pose_graph.h:17,
+                 from /home/zzl/catkin_ws/src/vins_mono/pose_graph/src/pose_graph.cpp:1:
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/DBoW/TemplatedVocabulary.h: In instantiation of ‘void DBoW2::TemplatedVocabulary<TDescriptor, F>::loadBin(const string&) [with TDescriptor = boost::dynamic_bitset<>; F = DBoW2::FBrief; std::string = std::__cxx11::basic_string<char>]’:
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/DBoW/TemplatedVocabulary.h:439:5:   required from ‘DBoW2::TemplatedVocabulary<TDescriptor, F>::TemplatedVocabulary(const string&) [with TDescriptor = boost::dynamic_bitset<>; F = DBoW2::FBrief; std::string = std::__cxx11::basic_string<char>]’
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/pose_graph.cpp:38:39:   required from here
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/DBoW/TemplatedVocabulary.h:1529:29: warning: comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int32_t’ {aka ‘int’} [-Wsign-compare]
+ 1529 |   for(unsigned int i = 0; i < voc.nNodes; ++i)
+      |                           ~~^~~~~~~~~~~~
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/DBoW/TemplatedVocabulary.h:1553:29: warning: comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int32_t’ {aka ‘int’} [-Wsign-compare]
+ 1553 |   for(unsigned int i = 0; i < voc.nWords; ++i)
+      |                           ~~^~~~~~~~~~~~
+In file included from /home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/VocabularyBinary.cpp:1:
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/VocabularyBinary.hpp: In constructor ‘VINSLoop::Vocabulary::Vocabulary()’:
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/VocabularyBinary.hpp:31:11: warning: ‘VINSLoop::Vocabulary::nodes’ will be initialized after [-Wreorder]
+   31 |     Node* nodes;
+      |           ^~~~~
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/VocabularyBinary.hpp:29:13: warning:   ‘int32_t VINSLoop::Vocabulary::nWords’ [-Wreorder]
+   29 |     int32_t nWords;
+      |             ^~~~~~
+/home/zzl/catkin_ws/src/vins_mono/pose_graph/src/ThirdParty/VocabularyBinary.cpp:5:1: warning:   when initialized here [-Wreorder]
+    5 | VINSLoop::Vocabulary::Vocabulary()
+      | ^~~~~~~~
+---
+Finished <<< pose_graph [22.4s]
+
+Summary: 6 packages finished [2min 53s]
+  2 packages had stderr output: pose_graph vins_estimator

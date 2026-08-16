@@ -1,0 +1,109 @@
+{
+  "version": "3.3.9",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "basket",
+      "score": null,
+      "points": [
+        [
+          624.5000000000002,
+          1778.5
+        ],
+        [
+          1143.2500000000002,
+          872.25
+        ],
+        [
+          1937.0000000000002,
+          884.75
+        ],
+        [
+          2262.0,
+          1716.0
+        ],
+        [
+          1118.2500000000002,
+          2753.5
+        ],
+        [
+          537.0000000000002,
+          2547.25
+        ],
+        [
+          412.0000000000002,
+          2141.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "polygon",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "red",
+      "score": null,
+      "points": [
+        [
+          999.5000000000002,
+          1278.5
+        ],
+        [
+          1924.5000000000002,
+          1278.5
+        ],
+        [
+          1924.5000000000002,
+          2203.5
+        ],
+        [
+          999.5000000000002,
+          2203.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "red",
+      "score": null,
+      "points": [
+        [
+          618.2500000000002,
+          1759.75
+        ],
+        [
+          1343.2500000000002,
+          1759.75
+        ],
+        [
+          1343.2500000000002,
+          2491.0
+        ],
+        [
+          618.2500000000002,
+          2491.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "..\\images\\IMG_2621.JPG",
+  "imageData": null,
+  "imageHeight": 4032,
+  "imageWidth": 3024
+}
